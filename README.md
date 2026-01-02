@@ -16,7 +16,8 @@ A high-converting, premium landing page for a roofing and fencing contractor bas
 
 ## Tech Stack
 
-- Next.js 14 (App Router)
+- Next.js 16 (App Router)
+- React 19
 - TypeScript
 - Tailwind CSS
 - Lucide React (Icons)
